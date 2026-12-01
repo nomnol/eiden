@@ -1,0 +1,71 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background: var(--bg-surface-alt);
+  color: var(--text-primary);
+  border: 1px solid var(--border-subtle);
+  border-radius: @radius-pill;
+  padding: 7px 14px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+
+  &:hover:not(:disabled) {
+    background-color: var(--bg-surface-hover);
+    border-color: var(--border-strong);
+  }
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  &_primary {
+    background-color: @brand;
+    border-color: @brand;
+    color: #ffffff;
+
+    &:hover:not(:disabled) {
+      background-color: @brand-hover;
+      border-color: @brand-hover;
+    }
+
+    &:active:not(:disabled) {
+      background-color: @brand-click;
+    }
+  }
+
+  &_secondary {
+    background-color: @secondary;
+    border-color: @secondary;
+    color: #ffffff;
+
+    &:hover:not(:disabled) {
+      background-color: @secondary-hover;
+      border-color: @secondary-hover;
+    }
+
+    &:active:not(:disabled) {
+      background-color: @secondary-click;
+    }
+  }
+
+  &_reset {
+    background-color: @primary;
+    border-color: @primary;
+    color: #ffffff;
+
+    &:hover:not(:disabled) {
+      background-color: @primary-hover;
+      border-color: @primary-hover;
+    }
+
+    &:active:not(:disabled) {
+      background-color: @primary-click;
+    }
+  }
+}

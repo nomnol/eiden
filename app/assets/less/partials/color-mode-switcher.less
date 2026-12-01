@@ -1,0 +1,51 @@
+.color-mode-switcher {
+  position: relative;
+  width: 44px;
+  height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  &__checkbox {
+    height: 42px;
+    width: 42px;
+    appearance: none;
+    -webkit-appearance: none;
+    background-color: var(--bg-surface-alt);
+    box-shadow: -4px -4px 10px rgba(255, 255, 255, 0.5),
+      4px 4px 10px rgba(70, 70, 70, 0.14);
+    border-radius: 50%;
+    border: 3px solid var(--bg-page);
+    outline: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+
+    &:focus-visible {
+      border-color: var(--accent-secondary);
+    }
+  }
+
+  &__checkbox::after {
+    content: '';
+    display: inline-flex;
+    width: 18px;
+    height: 18.6px;
+    background-image: url('~/assets/svg/power-off.svg');
+    background-repeat: no-repeat;
+    background-size: contain;
+    transition: background-image 0.2s ease;
+  }
+
+  &__checkbox:hover::after,
+  &__checkbox:checked::after {
+    background-image: url('~/assets/svg/power-on.svg');
+  }
+
+  &__checkbox_dark {
+    box-shadow: inset 0 0 0 1px var(--border-strong);
+    border-color: var(--bg-surface);
+  }
+}
